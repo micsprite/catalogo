@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Tienda | Productos</title>
+
+  <!-- Hoja de estilos externa -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ==================== BARRA DE NAVEGACIÓN ==================== -->
+  <header>
+    <nav class="nav">
+      <a href="#inicio" class="logo">🛍️ Mi Tienda</a>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ==================== INICIO ==================== -->
+  <section class="hero" id="inicio">
+    <h1>Productos de calidad al mejor precio</h1>
+    <p>Haz tu pedido en segundos directamente por WhatsApp. Envíos rápidos y atención personalizada.</p>
+    <a href="#catalogo" class="btn btn-blanco">Ver catálogo</a>
+  </section>
+
+  <!-- ==================== CATÁLOGO (6 PRODUCTOS) ==================== -->
+  <section id="catalogo">
+    <div class="contenedor">
+      <h2 class="titulo-seccion">Nuestro Catálogo</h2>
+      <p class="subtitulo">Elige tu producto y pídelo por WhatsApp con un solo clic</p>
+
+      <div class="grid-productos">
+
+        <!-- Producto 1 -->
+        <article class="producto">
+          <img src="https://picsum.photos/seed/producto1/500/400" alt="Producto 1">
+          <div class="producto-info">
+            <h3>Camiseta Básica</h3>
+            <p>Camiseta de algodón 100%, disponible en varios colores y tallas.</p>
+            <span class="precio">$199 MXN</span>
+            <button class="btn btn-whatsapp"
+              onclick="pedirProducto('Camiseta Básica', '$199 MXN')">
+              Pedir por WhatsApp
+            </button>
+          </div>
+        </article>
+
+        <!-- Producto 2 -->
+        <article class="producto">
+          <img src="https://picsum.photos/seed/producto2/500/400" alt="Producto 2">
+          <div class="producto-info">
+            <h3>Taza Cerámica</h3>
+            <p>Taza artesanal de 350 ml, ideal para café o té. Diseño moderno.</p>
+            <span class="precio">$149 MXN</span>
+            <button class="btn btn-whatsapp"
+              onclick="pedirProducto('Taza Cerámica', '$149 MXN')">
+              Pedir por WhatsApp
+            </button>
+          </div>
+        </article>
+
+        <!-- Producto 3 -->
+        <article class="producto">
+          <img src="https://picsum.photos/seed/producto3/500/400" alt="Producto 3">
+          <div class="producto-info">
+            <h3>Mochila Urbana</h3>
+            <p>Mochila resistente al agua con compartimento para laptop de 15".</p>
+            <span class="precio">$549 MXN</span>
+            <button class="btn btn-whatsapp"
+              onclick="pedirProducto('Mochila Urbana', '$549 MXN')">
+              Pedir por WhatsApp
+            </button>
+          </div>
+        </article>
+
+        <!-- Producto 4 -->
+        <article class="producto">
+          <img src="https://picsum.photos/seed/producto4/500/400" alt="Producto 4">
+          <div class="producto-info">
+            <h3>Gorra Deportiva</h3>
+            <p>Gorra ajustable con protección UV, perfecta para actividades al aire libre.</p>
+            <span class="precio">$179 MXN</span>
+            <button class="btn btn-whatsapp"
+              onclick="pedirProducto('Gorra Deportiva', '$179 MXN')">
+              Pedir por WhatsApp
+            </button>
+          </div>
+        </article>
+
+        <!-- Producto 5 -->
+        <article class="producto">
+          <img src="https://picsum.photos/seed/producto5/500/400" alt="Producto 5">
+          <div class="producto-info">
+            <h3>Botella Térmica</h3>
+            <p>Botella de acero inoxidable de 750 ml, mantiene el frío 24 h y el calor 12 h.</p>
+            <span class="precio">$299 MXN</span>
+            <button class="btn btn-whatsapp"
+              onclick="pedirProducto('Botella Térmica', '$299 MXN')">
+              Pedir por WhatsApp
+            </button>
+          </div>
+        </article>
+
+        <!-- Producto 6 -->
+        <article class="producto">
+          <img src="https://picsum.photos/seed/producto6/500/400" alt="Producto 6">
+          <div class="producto-info">
+            <h3>Cuaderno Premium</h3>
+            <p>Cuaderno de 200 hojas con pasta dura y acabado mate. Ideal para notas.</p>
+            <span class="precio">$129 MXN</span>
+            <button class="btn btn-whatsapp"
+              onclick="pedirProducto('Cuaderno Premium', '$129 MXN')">
+              Pedir por WhatsApp
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACTO ==================== -->
+  <section id="contacto">
+    <div class="contenedor">
+      <h2 class="titulo-seccion">Contacto</h2>
+      <p class="subtitulo">¿Tienes dudas? Estamos para ayudarte</p>
+
+      <div class="contacto-grid">
+        <div class="contacto-card">
+          <div class="icono">📱</div>
+          <h3>WhatsApp</h3>
+          <p>+52 1 55 1234 5678</p>
+        </div>
+
+        <div class="contacto-card">
+          <div class="icono">✉️</div>
+          <h3>Correo</h3>
+          <p>ventas@mitienda.com</p>
+        </div>
+
+        <div class="contacto-card">
+          <div class="icono">🕒</div>
+          <h3>Horario</h3>
+          <p>Lunes a sábado<br>9:00 a 19:00 h</p>
+        </div>
+
+        <div class="contacto-card">
+          <div class="icono">📍</div>
+          <h3>Ubicación</h3>
+          <p>Ciudad de México, México</p>
+        </div>
+      </div>
+
+      <div class="centro">
+        <button class="btn btn-whatsapp" style="max-width:320px;"
+          onclick="pedirProducto('información general', '')">
+          Escríbenos por WhatsApp
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer>
+    <p><strong>Mi Tienda</strong> — Todos los derechos reservados © <span id="anio"></span></p>
+    <p>Hecho con ❤️ | <a href="#inicio">Volver arriba</a></p>
+  </footer>
+
+  <!-- ==================== BOTÓN FLOTANTE DE WHATSAPP ==================== -->
+  <a href="#" class="whatsapp-flotante" title="Escríbenos por WhatsApp"
+     onclick="pedirProducto('información general', ''); return false;">
+    <svg viewBox="0 0 24 24">
+      <path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.6.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5 4.5 2.9 1.3 2.9.9 3.4.8.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4z"/>
+      <path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3C4.2 15 3.8 13.5 3.8 12 3.8 7.5 7.5 3.8 12 3.8s8.2 3.7 8.2 8.2-3.7 8.2-8.2 8.2z"/>
+    </svg>
+  </a>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    /* ⚠️ CAMBIA ESTE NÚMERO POR EL TUYO
+       Formato: código de país + número, SIN +, SIN espacios ni guiones.
+       Ejemplo México: 5215512345678  |  España: 34600123456 */
+    const numeroWhatsApp = "5215512345678";
+
+    function pedirProducto(nombre, precio) {
+      let mensaje = "";
+
+      if (precio) {
+        mensaje = `¡Hola! 👋 Me interesa pedir el producto: *${nombre}* con precio de *${precio}*. ¿Está disponible?`;
+      } else {
+        mensaje = `¡Hola! 👋 Quisiera más información sobre sus productos, por favor.`;
+      }
+
+      const url = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensaje)}`;
+      window.open(url, "_blank");
+    }
+
+    document.getElementById("anio").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
