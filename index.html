@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Tienda | Productos</title>
+
+  <!-- Hoja de estilos externa -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ==================== BARRA DE NAVEGACIÓN ==================== -->
+  <header>
+    <nav class="nav">
+      <a href="#inicio" class="logo">🛍️</a>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="#informacion">Informacion</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ==================== INICIO ==================== -->
+  <section class="hero" id="inicio">
+    <h1>Productos de calidad al mejor precio</h1>
+    <p>Haz tu pedido en segundos directamente por WhatsApp. Te atendemos enseguida!</p>
+    <a href="#catalogo" class="btn btn-blanco">Ver catálogo</a>
+  </section>
+
+  <!-- ==================== CATÁLOGO (1 PRODUCTOS) ==================== -->
+  <section id="catalogo">
+    <div class="contenedor">
+      <h2 class="titulo-seccion">Nuestros Productos</h2>
+      <p class="subtitulo">Elige tu producto y pídelo por WhatsApp con un solo clic</p>
+
+      <div class="grid-productos">
+
+        <!-- Producto 1 -->
+        <article class="producto">
+          <img src="images/product-1.jpg" alt="Producto 1">
+          <div class="producto-info">
+            <h3>Pulsera Dorada</h3>
+            <p>Pulsera elastica de cuentas doradas</p>
+            <span class="precio">$500 CUP</span>
+            <button class="btn btn-whatsapp"
+              onclick="pedirProducto('Pulsera Dorada', '$500 CUP')">
+              Pedir por WhatsApp
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== INFORMACION, PREGUNTAS FRECUENTES ==================== -->
+  <section id="informacion">
+    <h2 class="titulo-seccion">Informacion</h2>
+    <p>Este es una catalogo donde podra ver una variedad de productos desde la comodidad de su casa con la posiblidad de encargarlos por whatsapp para tenerlos listos para recoger.</p>
+    <h3>Opcion "Pedir por whatsapp"</h3>
+    <p>La opcion pedir por whatsapp funciona de la siguiente manera: al usted encontrar el producto que le guste y quiera comprar presione el boton "Pedir por whatsapp" y al hacerlo este lo trasladara a su whatsapp a un chat con una persona que se encargara de atenderlo, en el chat tendra un mensaje ya preparado con la solicitud de compra del producto solo presione el boton de enviar y espere a ser atendido.</p>
+
+    <h3>Preguntas frecuentas</h3>
+    <h4>Cuentan con domicilio?</h4>
+    <p class="faq">No</p>
+
+  </section>
+
+  <!-- ==================== CONTACTO ==================== -->
+  <section id="contacto">
+    <div class="contenedor">
+      <h2 class="titulo-seccion">Contacto</h2>
+      <p class="subtitulo">¿Tienes dudas? Estamos para ayudarte</p>
+
+      <div class="contacto-grid">
+        <div class="contacto-card">
+          <div class="icono">📱</div>
+          <h3>WhatsApp</h3>
+          <p>+53 50294841</p>
+        </div>
+
+        <div class="contacto-card">
+          <div class="icono">✉️</div>
+          <h3>Correo</h3>
+          <p>michel.danielramirez@gmail.com</p>
+        </div>
+
+        <div class="contacto-card">
+          <div class="icono">🕒</div>
+          <h3>Horario</h3>
+          <p>Lunes a sábado<br>9:00am a 4:00pm</p>
+        </div>
+
+        <div class="contacto-card">
+          <div class="icono">📍</div>
+          <h3>Ubicación</h3>
+          <p>Las Tunas, Tunas</p>
+        </div>
+      </div>
+
+      <div class="centro">
+        <button class="btn btn-whatsapp" style="max-width:320px;"
+          onclick="pedirProducto('información general', '')">
+          Escríbenos por WhatsApp
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer>
+    <p><strong>🛍️</strong> — Todos los derechos reservados © <span id="anio"></span></p>
+    <p>Para servirte | <a href="#inicio">Volver arriba</a></p>
+  </footer>
+
+  <!-- ==================== BOTÓN FLOTANTE DE WHATSAPP ==================== -->
+  <a href="#" class="whatsapp-flotante" title="Escríbenos por WhatsApp"
+     onclick="pedirProducto('información general', ''); return false;">
+    <svg viewBox="0 0 24 24">
+      <path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.6.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5 4.5 2.9 1.3 2.9.9 3.4.8.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4z"/>
+      <path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3C4.2 15 3.8 13.5 3.8 12 3.8 7.5 7.5 3.8 12 3.8s8.2 3.7 8.2 8.2-3.7 8.2-8.2 8.2z"/>
+    </svg>
+  </a>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    /* ⚠️ CAMBIA ESTE NÚMERO POR EL TUYO
+       Formato: código de país + número, SIN +, SIN espacios ni guiones.
+       Ejemplo México: 5215512345678  |  España: 34600123456 */
+    const numeroWhatsApp = "5350294841";
+
+    function pedirProducto(nombre, precio) {
+      let mensaje = "";
+
+      if (precio) {
+        mensaje = `¡Hola! 👋 Me interesa pedir el producto: *${nombre}* con precio de *${precio}*. ¿Está disponible?`;
+      } else {
+        mensaje = `¡Hola! 👋 Quisiera más información sobre sus productos, por favor.`;
+      }
+
+      const url = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensaje)}`;
+      window.open(url, "_blank");
+    }
+
+    document.getElementById("anio").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
